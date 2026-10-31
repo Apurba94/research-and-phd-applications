@@ -7,7 +7,7 @@ what is due, what is missing and where your time should go.
 Everything stays on your computer in one SQLite file. The app has no account, no cloud and no
 telemetry, and it never sends email.
 
-**Run it:** `dist\Research and PhD Applications.exe` needs no installation and no Python.
+**Run it:** download the `.exe` from the [Releases page](https://github.com/Apurba94/research-and-phd-applications/releases/latest) and double-click it. It needs no installation and no Python. If you build from source, it lands in `dist\`.
 
 ## What is inside
 
